@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <style>
+
+        body{
+            
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333333e0;
+        }
+
+        header{
+            background-image: url(https://swankco.com/wp-content/uploads/Contact-Page-banner.jpg);
+            background-size: cover;
+            background-position: center;
+            padding: 80px 20px;
+            text-align: center;
+            color: #121111;
+        }
+        header h1 a{
+            text-decoration: none;
+            font-size: 60px;
+            color: inherit;
+        }
+
+        
+
+
+        .info-section{
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0, 0, 0.1);
+        }
+        
+        .info-section h4{
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .info-section h6{
+            line-height: 1.6;
+            margin-bottom:20px ;
+        }
+
+        .contact-form {
+               max-width: 600px;
+               margin: 40px auto;
+               background-color: #fff;
+               padding: 30px;
+               border-radius: 10px;
+               box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .contact-form input {
+            width: 100%;
+            margin-bottom: 30px;
+            padding: 10px 0;
+            font-size: 16px;
+            border: none;
+            border-bottom: 2px solid #888;
+            background-color: transparent;
+            outline:none ;
+            transition: border-color 0.3s;
+        }
+
+        .contact-form input:focus {
+               border-bottom-color: #007bff ;
+        }
+
+        .CONTACT {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px 20px;
+        }
+
+         .CONTACT img{
+            padding-left: 30px;
+                 border-radius: 20px;
+                 width: 400px;
+                 height: 400px;
+         }
+
+        .CONTACT > div{
+           flex: 1 1 300px;
+           max-width: 600px;
+        }
+
+        @media (max-width: 768px) {
+            .first,
+            .first.reverse{
+                flex-direction: column !important;
+                text-align: center;
+            }
+
+            .first img{
+                max-width: 90%;
+            }
+            .CONTACT{
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        .body{
+            padding-top: 40px ;
+            padding-bottom: 40px ;
+            background-color: #191414;
+        }
+
+
+
+
+       
+
+
+         img{
+            width: 100%;
+            max-width:300px ;
+            height: auto;
+            margin:10px ;
+            border-radius: 8px;
+        }
+        p{
+            flex: 1;
+            margin: 10px;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+        .first p{
+            flex: 1;
+            margin: 10px;
+            font-size: 17px;
+            line-height: 1.6;
+            min-width: 250px;
+        }
+
+        @media(max-width=900px){
+            .first,
+            .first.reverse{
+                flex-direction: column !important;
+                text-align: center;
+            }
+
+        }
+        @keyframes fadeslideup {
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+        } 
+        
+         span{
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: 7px;
+        }
+
+
+
+
+      footer{
+          color: aliceblue;
+          margin-top: 10ox;
+          padding: 50px;
+          text-align: center;
+          background-color: rgb(18, 23, 28) ;
+      }
+
+      footer a {
+          text-decoration: none;
+      }
+
+    
+
+
+      .row{
+            background-color: gray;
+            color: rgba(6, 9, 11, 0.723);
+            padding: 100px; 
+            
+        }
+       
+        .col a{
+             display: inline;
+             text-decoration: none;
+             padding-left: 10px;
+             padding: 30px;
+             font-size:25px;
+             font-family:open;
+             list-style: disc;
+             font-variant: normal;
+             color: rgba(245, 245, 245, 0.748);
+        }
+        .col h4{
+            font-size: 35px;
+            font-family: serif;margin: 40px;
+        }
+       .col ul li{
+            display: inline;
+            color: black;
+            text-decoration: none;
+        }
+      
+
+        .imalast{
+                width: 300px;
+                height: 300px;
+        }
+
+
+
+
+
+
+
+
+        .container-fluid{
+            background-color: #b2b2b2;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        #fst{
+            background-color: rgba(0, 0, 0, 0.939);
+            color: #f9f7f7;
+            display: grid;
+        }
+
+        .ars{
+            float: left;
+            padding: 20px;
+            background-color: #eeeaea69;
+            margin: 25px;
+            padding: 9px;
+            border-radius: 15px;
+            height: 365px;
+            width: 365px;
+            box-shadow: 0px 0px 10px;
+        }
+        .org{
+            padding: 4px;
+            margin: 4px;
+        }
+        .org h2{
+            font-size: 45px;
+        }
+        .org p{
+            font-size: 25px ;
+        }
+        #sec{
+            background-color: black;
+            color: #f9f7f7;
+            display: grid;
+        }
+
+        .ar{
+            float: right;
+            padding: 20px;
+            background-color: #eeeaea69;
+            margin: 25px;
+            padding: 9px;
+            border-radius: 15px;
+            height: 365px;
+            width: 365px;
+            box-shadow: 0px 0px 10px;
+        }
+        
+        .ar h2{
+            font-size:45px ;
+        }
+        .org{
+            padding: 4px;
+            margin: 4px;
+        }
+
+        a{
+            color: black;
+            text-decoration: none;
+        }
+
+        .container{
+            display: flex;
+            justify-content: center;
+            padding: 40px;
+            align-items: center;
+        }
+
+        .container a{
+            justify-content: center;
+            padding: 10px;
+        }
+
+        svg{
+            justify-content: center;
+        }
+
+        h4{
+            padding: 10px;
+        }
+
+        #asw{
+            display: block;
+            margin-left: auto;
+            margin-right: auto ;
+        }
+
+        form{
+            padding: 20px;
+            font-size: larger;
+        }
+        .craft{
+            
+            padding: 30px;
+        }
+        .craft h2{
+            padding: 20px;
+            text-align: center;
+            font-size: 50px;
+            font-weight: 700;
+            font-family: inherit;
+            
+        }
+        .craft p{
+            text-align: center;
+            font-size: 30px;
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .crafts{
+            padding: 30px;
+        }
+        .crafts h4{
+            color: rgba(0, 0, 0, 0.706);
+            padding: 20px;
+            text-align: center;
+            font-size: 55px;
+            font-weight: 700;
+            font-family: inherit;
+        }
+        .crafts p{
+            text-align: center;
+            font-size: 30px;
+            font-family: inherit;
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+      
+
+        .service{
+            display: flex;
+            text-align: center;
+            gap: 25px;
+            justify-content: center;
+
+        }
+      
+    .container-fluid{
+        padding: 40px;
+    }
+
+
+    </style>
+</head>
+
+<body>
+    <header>
+         <h1><a href=""> Home &gt; Contact Us</a>
+         </h1>
+   </header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+     <div class="body">
+
+      <div class="CONTACT">
+       
+
+        <div class="info-section text-center">
+            <h4>Let's Design Something Amazing Together</h4>
+            <hr>
+            <h6>
+                Office #304, Business Venue Building, <br>
+                Oud Metha Road, <br>
+                Plot -467-445 Dubai , UAE
+            </h6>
+            <h4>Get in Touch</h4>
+            <h6>
+                +867 79 787 789 <br>
+                +998 66 967 787
+            </h6>
+         </div>
+         
+        
+        <div class="contact-form">
+            <form>
+                <input type="text" placeholder="First Name " name="Name" required>
+                <input type="tel" placeholder="Phone Number" name="Phone" required>
+                <input type="email" placeholder="Email Address" name="Email" required>
+            </form>
+        </div>
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+<div>
+    <div class="container">
+
+         <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-building" viewBox="0 0 16 16">
+                     <path d="M4 2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zM4 5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM7.5 5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM4.5 8a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5z"/>
+                     <path d="M2 1a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1zm11 0H3v14h3v-2.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 .5.5V15h3z"/>
+                     </svg> 
+                      <h4>Interior Design</h4>
+       </a>
+        
+        <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-house-gear-fill" viewBox="0 0 16 16">
+                     <path d="M7.293 1.5a1 1 0 0 1 1.414 0L11 3.793V2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v3.293l2.354 2.353a.5.5 0 0 1-.708.708L8 2.207 1.354 8.854a.5.5 0 1 1-.708-.708z"/>
+                     <path d="M11.07 9.047a1.5 1.5 0 0 0-1.742.26l-.02.021a1.5 1.5 0 0 0-.261 1.742 1.5 1.5 0 0 0 0 2.86 1.5 1.5 0 0 0-.12 1.07H3.5A1.5 1.5 0 0 1 2 13.5V9.293l6-6 4.724 4.724a1.5 1.5 0 0 0-1.654 1.03"/>
+                     <path d="m13.158 9.608-.043-.148c-.181-.613-1.049-.613-1.23 0l-.043.148a.64.64 0 0 1-.921.382l-.136-.074c-.561-.306-1.175.308-.87.869l.075.136a.64.64 0 0 1-.382.92l-.148.045c-.613.18-.613 1.048 0 1.229l.148.043a.64.64 0 0 1 .382.921l-.074.136c-.306.561.308 1.175.869.87l.136-.075a.64.64 0 0 1 .92.382l.045.149c.18.612 1.048.612 1.229 0l.043-.15a.64.64 0 0 1 .921-.38l.136.074c.561.305 1.175-.309.87-.87l-.075-.136a.64.64 0 0 1 .382-.92l.149-.044c.612-.181.612-1.049 0-1.23l-.15-.043a.64.64 0 0 1-.38-.921l.074-.136c.305-.561-.309-1.175-.87-.87l-.136.075a.64.64 0 0 1-.92-.382ZM12.5 14a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3"/>
+                     </svg>
+                     <h4>Concept creation</h4>
+       </a>
+       
+       <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-bar-chart-fill" viewBox="0 0 16 16">
+                   <path d="M1 11a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1zm5-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zm5-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1z"/>
+                  </svg>
+                  <h4>Project Management</h4>
+       </a>
+        
+       <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-palette-fill" viewBox="0 0 16 16">
+                   <path d="M12.433 10.07C14.133 10.585 16 11.15 16 8a8 8 0 1 0-8 8c1.996 0 1.826-1.504 1.649-3.08-.124-1.101-.252-2.237.351-2.92.465-.527 1.42-.237 2.433.07M8 5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m4.5 3a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3M5 6.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m.5 6.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3"/>
+                   </svg>
+                    <h4>Design Consultation</h4>
+       </a>
+   </div>
+
+       <div class="container">
+           <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-file-earmark-richtext-fill" viewBox="0 0 16 16">
+                      <path d="M9.293 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.707A1 1 0 0 0 13.707 4L10 .293A1 1 0 0 0 9.293 0M9.5 3.5v-2l3 3h-2a1 1 0 0 1-1-1M7 6.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.861 1.542 1.33.886 1.854-1.855a.25.25 0 0 1 .289-.047l1.888.974V9.5a.5.5 0 0 1-.5.5H5a.5.5 0 0 1-.5-.5V9s1.54-1.274 1.639-1.208M5 11h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1 0-1m0 2h3a.5.5 0 0 1 0 1H5a.5.5 0 0 1 0-1"/>
+                       </svg>
+                        <h4>Civil Defense Approvals</h4>
+           </a>
+   
+           <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-calendar2-event-fill" viewBox="0 0 16 16">
+                       <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5m9.954 3H2.545c-.3 0-.545.224-.545.5v1c0 .276.244.5.545.5h10.91c.3 0 .545-.224.545-.5v-1c0-.276-.244-.5-.546-.5M11.5 7a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5z"/>
+                       </svg>
+                       <h4>Event Buildup</h4>
+           </a>
+   
+           <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-send-check-fill" viewBox="0 0 16 16">
+               <path d="M15.964.686a.5.5 0 0 0-.65-.65L.767 5.855H.766l-.452.18a.5.5 0 0 0-.082.887l.41.26.001.002 4.995 3.178 1.59 2.498C8 14 8 13 8 12.5a4.5 4.5 0 0 1 5.026-4.47zm-1.833 1.89L6.637 10.07l-.215-.338a.5.5 0 0 0-.154-.154l-.338-.215 7.494-7.494 1.178-.471z"/>
+               <path d="M16 12.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0m-1.993-1.679a.5.5 0 0 0-.686.172l-1.17 1.95-.547-.547a.5.5 0 0 0-.708.708l.774.773a.75.75 0 0 0 1.174-.144l1.335-2.226a.5.5 0 0 0-.172-.686"/>
+             </svg>
+              <h4>DM Approval</h4>
+           </a>
+
+
+       </div>
+   </div>
+ 
+   <div id="" class="container-fluid">
+        <div class="">
+          <br>
+              <h3>We'd Love To Hear From You</h3>
+           <h2>CONTACT US</h2>
+           <br>
+           <br>
+           <h3>
+               Take The First Step , We <br>
+               Will Take Care For the Rest
+           </h3>
+           <br>
+           <form>
+               <table>
+                   <tr>
+                       <td><input type="text" placeholder="Firstname" name="Name"></td>
+                   </tr>
+                   <tr>
+                       <td><input type="number" placeholder="Phone Number"></td>
+                   </tr>
+                   <tr>
+                       <td><input type="text" placeholder="Email Address"></td>
+                   </tr>
+               </table>
+           </form>
+        </div>
+   </div>
+    
+
+    <div id="sec" class="container-fluid">
+       <div class="org">
+           <br>
+           <h4>Find Us Here</h4>
+           <hr>
+           <h6>Office #304 , business Venue Building , <br>
+               Oud Metha Road , <br>
+               Plot - 319-114 Dubai , UAE
+           </h6>
+           <h4>Get In Touch</h4>
+           <h6>
+               +971 55 854 5049 <br>
+               +971 44 966 567
+           </h6>
+       </div>
+    </div>
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="container-fluid text-center ">
+    <div class="row">
+      <div class="col">
+             <h4>CONTACT INFORMATION</h4> <br>
+             <p>+971 55 855 5043 <br>
+                +971 43 977 310 <br>
+                info@refiniteconstruction.com <br>
+                office #304, business venue building , Oud Metha Road ,
+                Plot -319-114 Dubai , UAE
+        </p>
+      </div>
+      <div class="col">
+           <img   class="imalast"  src="https://media.istockphoto.com/id/1359838986/photo/the-manager-is-reading-the-resume-and-is-interviewing-the-new-employee-negotiating-business.jpg?s=612x612&w=0&k=20&c=x6gpp9jg1zb0rJ3Xnvor4dZT8-mAGQ4XAza4y3cN_-w="       alt="">
+      </div>
+      <div class="col">
+               <h4>SERVICE</h4>
+          <ul>
+            <li><a href="">Concept creation</a></li> <br>
+            <li><a href="">Design Consulting</a></li> <br>
+            <li><a href="">Civil contracting</a></li> <br>
+            <li><a href="">DM approvals</a></li> <br>
+            <li><a href="">Project Managements </a></li> <br>
+          </ul>
+       </div>
+    </div>
+</div> 
+<footer>
+2025 &copy Refinite construction International All rights reserved
+<br>
+<a href="">Private Policy</a>
+</footer>
+
+
+
+ <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+</body>
+</html>    

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <style>
+        .first{
+            padding-right: 200px;
+            padding-left: 200px;
+            display: flex;
+            align-items: center;
+            margin: 30px 20px;
+            opacity: -2;
+            transform: translateY(40px);
+            animation:  fadeslideup 1s forwards;
+        }
+        .first.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .first:nth-child(2){
+            animation-delay: 0.2s;
+        }
+        .first:nth-child(3){
+            animation-delay: 0.6s;
+        }
+
+         img{
+            width: 100%;
+            max-width:300px ;
+            height: auto;
+            margin:10px ;
+            border-radius: 8px;
+        }
+        p{
+            flex: 1;
+            margin: 10px;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+        .first p{
+            flex: 1;
+            margin: 10px;
+            font-size: 17px;
+            line-height: 1.6;
+            min-width: 250px;
+        }
+
+        @media(max-width=900px){
+            .first,
+            .first.reverse{
+                flex-direction: column !important;
+                text-align: center;
+            }
+
+        }
+        @keyframes fadeslideup {
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+        } 
+        
+         span{
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: 7px;
+        }
+    </style>
+</head>
+<body>
+    <div class="first">
+        <img src="https://assets.promptbase.com/DALLE_IMAGES%2FjWjsUnpl6hewYIQO3SUVcFtzAlS2%2Fresized%2F1726074183652w_800x800.webp?alt=media&token=220d023a-ba0a-4f41-8972-e99d88c29a04"  alt="">
+    
+        <p><span> ARCHITECTURE</span> <br><br>
+         Our architecture service is dedicated to creating 
+         innovative and functional designs that cater to your
+          unique needs and aspirations. With a keen focus on 
+          both aesthetic appeal and practicality, our team of 
+          experienced architects collaborates closely with clients
+           to bring their vision to life. From concept development to
+            the final blueprint, we strive to exceed expectations by 
+            delivering designs that not only enhance the built environment
+             but also elevate the overall user experience. Whether it’s 
+             residential, commercial, or institutional projects, we are committed to 
+             delivering excellence in every aspect of architectural design.
+        </p>
+    </div>
+    
+    <div class="first reverse">
+        <img src="https://assets.promptbase.com/DALLE_IMAGES%2FjWjsUnpl6hewYIQO3SUVcFtzAlS2%2Fresized%2F1726074183652w_800x800.webp?alt=media&token=220d023a-ba0a-4f41-8972-e99d88c29a04" alt="">
+        <p> <span> ARCHITECTURE</span> <br><br>
+             Our architecture service is dedicated to creating 
+            innovative and functional designs that cater to your
+             unique needs and aspirations. With a keen focus on 
+             both aesthetic appeal and practicality, our team of 
+             experienced architects collaborates closely with clients
+              to bring their vision to life. From concept development to
+               the final blueprint, we strive to exceed expectations by 
+               delivering designs that not only enhance the built environment
+                but also elevate the overall user experience. Whether it’s 
+                residential, commercial, or institutional projects, we are committed to 
+                delivering excellence in every aspect of architectural design.
+           </p>
+           <nav></nav>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>service</title>
+    <link rel="stylesheet" href="/css/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <style>
+
+        header{
+            padding: 90px;
+            text-align: center;
+            background-image: url(https://miro.medium.com/v2/resize:fit:16512/0*2pfKp_rxfHhELuBr);
+            background-attachment: fixed;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        hr{
+            margin-right: 200px;
+            color: white;
+            border-width: 4px;
+        }
+
+        .container-fluid{
+            background-color: #b2b2b2;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        #fst{
+            background-color: rgba(0, 0, 0, 0.939);
+            color: #f9f7f7;
+            display: grid;
+        }
+
+        .ars{
+            float: left;
+            padding: 20px;
+            background-color: #eeeaea69;
+            margin: 25px;
+            padding: 9px;
+            border-radius: 15px;
+            height: 365px;
+            width: 365px;
+            box-shadow: 0px 0px 10px;
+        }
+        .org{
+            padding: 4px;
+            margin: 4px;
+        }
+        .org h2{
+            font-size: 45px;
+        }
+        .org p{
+            font-size: 25px ;
+        }
+        #sec{
+            background-color: black;
+            color: #f9f7f7;
+            display: grid;
+        }
+
+        .ar{
+            float: right;
+            padding: 20px;
+            background-color: #eeeaea69;
+            margin: 25px;
+            padding: 9px;
+            border-radius: 15px;
+            height: 365px;
+            width: 365px;
+            box-shadow: 0px 0px 10px;
+        }
+        
+        .ar h2{
+            font-size:45px ;
+        }
+        .org{
+            padding: 4px;
+            margin: 4px;
+        }
+
+        a{
+            color: black;
+            text-decoration: none;
+        }
+
+        .container{
+            display: flex;
+            justify-content: center;
+            padding: 40px;
+            align-items: center;
+        }
+
+        .container a{
+            justify-content: center;
+            padding: 10px;
+        }
+
+        svg{
+            justify-content: center;
+        }
+
+        h4{
+            padding: 10px;
+        }
+
+        #asw{
+            display: block;
+            margin-left: auto;
+            margin-right: auto ;
+        }
+
+        form{
+            padding: 20px;
+            font-size: larger;
+        }
+        .craft{
+            
+            padding: 30px;
+        }
+        .craft h2{
+            padding: 20px;
+            text-align: center;
+            font-size: 50px;
+            font-weight: 700;
+            font-family: inherit;
+            
+        }
+        .craft p{
+            text-align: center;
+            font-size: 30px;
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .crafts{
+            padding: 30px;
+        }
+        .crafts h4{
+            color: rgba(0, 0, 0, 0.706);
+            padding: 20px;
+            text-align: center;
+            font-size: 55px;
+            font-weight: 700;
+            font-family: inherit;
+        }
+        .crafts p{
+            text-align: center;
+            font-size: 30px;
+            font-family: inherit;
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+      
+
+        .service{
+            display: flex;
+            text-align: center;
+            gap: 25px;
+            justify-content: center;
+
+        }
+      
+
+
+
+
+
+
+
+        .first{
+            padding: 40px;
+            padding-right: 200px;
+            padding-left: 200px;
+            display: flex;
+            align-items: center;
+            margin: 30px 20px;
+            opacity: -2;
+            transform: translateY(40px);
+            animation:  fadeslideup 1s forwards;
+        }
+        .first.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .first:nth-child(2){
+            animation-delay: 0.2s;
+        }
+        .first:nth-child(3){
+            animation-delay: 0.6s;
+        }
+
+        .first img{
+            width: 100%;
+            max-width:300px ;
+            height: auto;
+            margin:10px ;
+            border-radius: 8px;
+        }
+
+        
+        p{
+            flex: 1;
+            margin: 10px;
+            font-size: 20px;
+            line-height: 1.6;
+        }
+        .first p{
+            flex: 1;
+            margin: 10px;
+            font-size: 20px;
+            line-height: 1.6;
+            min-width: 250px;
+        }
+
+        @media(max-width=900px){
+            .first,
+            .first.reverse{
+                flex-direction: column !important;
+                text-align: center;
+            }
+
+        }
+        @keyframes fadeslideup {
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+        } 
+        
+         span{
+            font-size: 35px;
+            font-weight: 700;
+            letter-spacing: 7px;
+        }
+  
+        footer{
+          
+         
+          color: aliceblue;
+          margin-top: 10ox;
+          padding: 50px;
+          text-align: center;
+          background-color: rgba(18, 23, 28, 0.401) ;
+      }
+
+      footer a {
+          text-decoration: none;
+      }
+
+
+
+
+
+    </style>
+</head>
+
+
+
+<body>
+    <header>
+        <h1><a href="#"></a>SERVICE</h1>
+    </header>
+    <main>
+        <div id="fst" class="container-fluid">
+            <div class="org">
+                <br>
+                  <img  class="ars" src="https://cdn.decorilla.com/online-decorating/wp-content/uploads/2024/03/Luxurious-new-construction-interior-design-1024x683.jpg?width=900" width="400px" alt="">
+            <hr>
+                <h2>
+                    Transforming spaces,one project
+                    at a time
+                </h2>
+                <p>
+                    At refinite group, we offer a comprehensive range of interior design service yo cater to <br>
+                    diverse needs.Whether you're looking to revamp your office , factory , villa , <br>
+                    Restaurant , home , or retail space , we've got you covered.
+                </p>
+            </div>
+        </div>
+
+
+
+    <div id="sec" class="container-fluid">
+        <div class="org">
+            <br>
+              <img class="ar" src="https://www.bvpropertygroup.com/wp-content/uploads/2025/02/A-modern-house-in-the-Los-Angeles-Hills.png" width="300px" alt="">
+              <hr>
+              
+              <h2>
+                Project Management and civil contracting
+              </h2>
+              <p>
+                Delivering Excellence in project management and civil contracting
+              </p>
+        </div>
+    </div>
+
+    <br>
+    <br>
+
+
+    <div class="craft">
+        <h2>
+            CRAFTING TIMELESS BUILDING
+        </h2>
+        <P>
+            Design and Build services, offer an innovative 
+            solution to traditional construction challenges by
+             integrating design and construction into a seamless process. 
+             This approach saves time, reduces costs, and enhances communication. 
+             The Design and Build Company leads the industry with a unique approach
+              that prioritizes client’s needs and visions in every project.
+        </P>
+    </div>
+      
+
+
+    <div class="crafts">
+        <h4>OUR SERVICE</h4>
+        <P>Explore our Services</P>
+    </div>
+
+     <div class="service">
+         <div>
+            <img src="https://assets.promptbase.com/DALLE_IMAGES%2FjWjsUnpl6hewYIQO3SUVcFtzAlS2%2Fresized%2F1726074183652w_800x800.webp?alt=media&token=220d023a-ba0a-4f41-8972-e99d88c29a04" width="350px" height="350px" alt="">
+            <h4>Design</h4>
+         </div>
+         <div>
+            <img src="https://www.buildofy.com/blog/content/images/2025/06/21.jpeg" width="350px" height="350px" alt="">
+            <h4>ARCHITECTURE</h4>
+         </div>
+         <div>
+            <img src="https://maughanbuilding.com.au/wp-content/uploads/2020/05/attadale-1024x633-1.jpg" width="350px" height="350px" alt="">
+            <h4>CONSTRUCTION</h4>
+         </div>
+         <div>
+            <img src="https://i0.wp.com/www.conceptbespoke.com/wp-content/uploads/2018/03/9O1A7510.jpg?fit=1920%2C1280&ssl=1" width="350px" height="350px" alt="">
+            <h4>BESPOKE JOINERY</h4>
+         </div>
+     </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <div class="first">
+        <img src="https://www.fcilondon.co.uk/cdn-cgi/image/quality=60,f=auto/site-assets/landing-pages/Luxury-Joinery/benefits-of-bespoke-joinery.jpg"  alt="">
+    
+        <p><span> ARCHITECTURE</span> <br><br>
+         Our architecture service is dedicated to creating 
+         innovative and functional designs that cater to your
+          unique needs and aspirations. With a keen focus on 
+          both aesthetic appeal and practicality, our team of 
+          experienced architects collaborates closely with clients
+           to bring their vision to life. From concept development to
+            the final blueprint, we strive to exceed expectations by 
+            delivering designs that not only enhance the built environment
+             but also elevate the overall user experience. Whether it’s 
+             residential, commercial, or institutional projects, we are committed to 
+             delivering excellence in every aspect of architectural design.
+        </p>
+    </div>
+    
+    <div class="first reverse">
+        <img src="https://vicello.com.au/cdn/shop/files/hero_image_e1d8cc9e-b5fe-4b52-b363-727d577c7c9d.jpg?v=1733718618&width=3200" alt="">
+        <p> <span> DESIGN</span> <br><br>
+            Our design service encompasses both interior and exterior design solutions, tailored to suit your individual style and preferences. With a keen eye for detail and a passion for creativity, our team of designers works closely with clients to transform ideas into stunning realities. Whether it’s creating functional and aesthetically pleasing interiors for residential spaces or crafting innovative and eye-catching facades for commercial buildings, we are dedicated to delivering designs that inspire and captivate. 
+           </p>
+    </div>
+
+     
+    <DIV class="first">
+          <img src="https://i.pinimg.com/originals/96/f2/b1/96f2b1e924a9ffed1614851303dd67ee.jpg" alt="">
+        <P><SPAn>CONSTRUCTION</SPAn><br><br>
+            Our construction service is committed to delivering high-quality, on-time, and within-budget construction solutions for a wide range of projects. With a focus on professionalism and attention to detail, our experienced team of builders and craftsmen ensures that every aspect of the construction process is meticulously planned and executed to the highest standards. From site preparation and foundation work to finishing touches and handover, we are dedicated to exceeding client expectations and delivering projects that stand the test of time. 
+        </P>
+    </DIV>
+
+    
+    <div class="first reverse">
+        <img src="https://victorianjoinery.co.uk/wp-content/uploads/2023/03/bespoke-luxury-kitchens-vitorian-joinery-design-manufacturing-installation-11-1536x1024.webp" alt="">
+        <p><span>JOINERY</span><br><br>
+            Our joinery service specializes in crafting bespoke, custom-made joinery solutions that add style, functionality, and character to any space. From custom-built furniture pieces to intricate woodwork details, our team of skilled craftsmen combines traditional techniques with modern innovation to create unique and timeless pieces that reflect your individual taste and personality. Whether it’s crafting custom cabinetry for your kitchen, designing bespoke staircases, or creating unique architectural features, we are passionate about bringing your ideas to life with precision and craftsmanship. 
+        </p>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div>
+     <div class="container">
+
+          <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-building" viewBox="0 0 16 16">
+                      <path d="M4 2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zM4 5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM7.5 5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM4.5 8a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5z"/>
+                      <path d="M2 1a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1zm11 0H3v14h3v-2.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 .5.5V15h3z"/>
+                      </svg> 
+                       <h4>Interior Design</h4>
+        </a>
+         
+         <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-house-gear-fill" viewBox="0 0 16 16">
+                      <path d="M7.293 1.5a1 1 0 0 1 1.414 0L11 3.793V2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v3.293l2.354 2.353a.5.5 0 0 1-.708.708L8 2.207 1.354 8.854a.5.5 0 1 1-.708-.708z"/>
+                      <path d="M11.07 9.047a1.5 1.5 0 0 0-1.742.26l-.02.021a1.5 1.5 0 0 0-.261 1.742 1.5 1.5 0 0 0 0 2.86 1.5 1.5 0 0 0-.12 1.07H3.5A1.5 1.5 0 0 1 2 13.5V9.293l6-6 4.724 4.724a1.5 1.5 0 0 0-1.654 1.03"/>
+                      <path d="m13.158 9.608-.043-.148c-.181-.613-1.049-.613-1.23 0l-.043.148a.64.64 0 0 1-.921.382l-.136-.074c-.561-.306-1.175.308-.87.869l.075.136a.64.64 0 0 1-.382.92l-.148.045c-.613.18-.613 1.048 0 1.229l.148.043a.64.64 0 0 1 .382.921l-.074.136c-.306.561.308 1.175.869.87l.136-.075a.64.64 0 0 1 .92.382l.045.149c.18.612 1.048.612 1.229 0l.043-.15a.64.64 0 0 1 .921-.38l.136.074c.561.305 1.175-.309.87-.87l-.075-.136a.64.64 0 0 1 .382-.92l.149-.044c.612-.181.612-1.049 0-1.23l-.15-.043a.64.64 0 0 1-.38-.921l.074-.136c.305-.561-.309-1.175-.87-.87l-.136.075a.64.64 0 0 1-.92-.382ZM12.5 14a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3"/>
+                      </svg>
+                      <h4>Concept creation</h4>
+        </a>
+        
+        <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-bar-chart-fill" viewBox="0 0 16 16">
+                    <path d="M1 11a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1zm5-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zm5-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1z"/>
+                   </svg>
+                   <h4>Project Management</h4>
+        </a>
+         
+        <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-palette-fill" viewBox="0 0 16 16">
+                    <path d="M12.433 10.07C14.133 10.585 16 11.15 16 8a8 8 0 1 0-8 8c1.996 0 1.826-1.504 1.649-3.08-.124-1.101-.252-2.237.351-2.92.465-.527 1.42-.237 2.433.07M8 5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m4.5 3a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3M5 6.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m.5 6.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3"/>
+                    </svg>
+                     <h4>Design Consultation</h4>
+        </a>
+    </div>
+
+        <div class="container">
+            <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-file-earmark-richtext-fill" viewBox="0 0 16 16">
+                       <path d="M9.293 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.707A1 1 0 0 0 13.707 4L10 .293A1 1 0 0 0 9.293 0M9.5 3.5v-2l3 3h-2a1 1 0 0 1-1-1M7 6.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.861 1.542 1.33.886 1.854-1.855a.25.25 0 0 1 .289-.047l1.888.974V9.5a.5.5 0 0 1-.5.5H5a.5.5 0 0 1-.5-.5V9s1.54-1.274 1.639-1.208M5 11h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1 0-1m0 2h3a.5.5 0 0 1 0 1H5a.5.5 0 0 1 0-1"/>
+                        </svg>
+                         <h4>Civil Defense Approvals</h4>
+            </a>
+    
+            <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-calendar2-event-fill" viewBox="0 0 16 16">
+                        <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5m9.954 3H2.545c-.3 0-.545.224-.545.5v1c0 .276.244.5.545.5h10.91c.3 0 .545-.224.545-.5v-1c0-.276-.244-.5-.546-.5M11.5 7a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5z"/>
+                        </svg>
+                        <h4>Event Buildup</h4>
+            </a>
+    
+            <a href=""> <svg id="asw" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-send-check-fill" viewBox="0 0 16 16">
+                <path d="M15.964.686a.5.5 0 0 0-.65-.65L.767 5.855H.766l-.452.18a.5.5 0 0 0-.082.887l.41.26.001.002 4.995 3.178 1.59 2.498C8 14 8 13 8 12.5a4.5 4.5 0 0 1 5.026-4.47zm-1.833 1.89L6.637 10.07l-.215-.338a.5.5 0 0 0-.154-.154l-.338-.215 7.494-7.494 1.178-.471z"/>
+                <path d="M16 12.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0m-1.993-1.679a.5.5 0 0 0-.686.172l-1.17 1.95-.547-.547a.5.5 0 0 0-.708.708l.774.773a.75.75 0 0 0 1.174-.144l1.335-2.226a.5.5 0 0 0-.172-.686"/>
+              </svg>
+               <h4>DM Approval</h4>
+            </a>
+
+
+        </div>
+    </div>
+  
+    <div id="" class="container-fluid">
+         <div class="">
+           <br>
+               <h3>We'd Love To Hear From You</h3>
+            <h2>CONTACT US</h2>
+            <br>
+            <br>
+            <h3>
+                Take The First Step , We <br>
+                Will Take Care For the Rest
+            </h3>
+            <br>
+            <form>
+                <table>
+                    <tr>
+                        <td><input type="text" placeholder="Firstname" name="Name"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="number" placeholder="Phone Number"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" placeholder="Email Address"></td>
+                    </tr>
+                </table>
+            </form>
+         </div>
+    </div>
+     
+
+     <div id="sec" class="container-fluid">
+        <div class="org">
+            <br>
+            <h4>Find Us Here</h4>
+            <hr>
+            <h6>Office #304 , business Venue Building , <br>
+                Oud Metha Road , <br>
+                Plot - 319-114 Dubai , UAE
+            </h6>
+            <h4>Get In Touch</h4>
+            <h6>
+                +971 55 854 5049 <br>
+                +971 44 966 567
+            </h6>
+        </div>
+     </div>
+
+
+    </main>
+    <footer>
+        2025 &copy Refinite construction International All rights reserved
+        <br>
+        <a href="">Private Policy</a>
+      </footer>
+    <link rel="stylesheet" href="/js/bootstrap.js">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+</body>
+</html>

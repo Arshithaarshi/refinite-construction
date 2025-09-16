@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login </title>
+    <style>
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "poppins", sans-serif;
+      } 
+     body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-color: rgb(24, 46, 65);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        color: #00000086;
+        }
+        .ashee-container{
+            background: transparent;
+            border: 2px solid #fff;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 0 10px #fff;
+            width: 420px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .ashee-input-group{
+            width:100% ;
+            height: 50px;
+            margin: 20px 0;
+        }
+        .ashee-input-group input{
+            width: 100%;
+            height: 100%;
+            border: 2px solid #fff;
+            border-radius: 40px;
+            font-size: 16px;
+            padding: 10px;
+            background: transparent;
+            color: #fff;
+        }
+        .ashee-button{
+            width: 100%;
+            height: 50px;
+            border: none;
+            border-radius: 40px;
+            background-color: #fff;
+            color: #000;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        .ashee-options{
+            display: flex;
+            justify-content: space-between;
+            margin: 10px 0;
+            font-size: 14px;
+        }
+        #ashee-timer{
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        a{
+            text-decoration: none;
+            color: #fff;
+        }
+        .ashee-register{
+            margin-top: 15px;
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="ashee-container">
+        <form onsubmit="asheeLogin(event)">
+          <h1>Ashee login</h1>
+          <div class="ashee-input-group">
+            <input type="text" id="ashee-username" placeholder="Username" required>
+          </div>
+          <div class="ashee-input-group">
+            <input type="password" id="ashee-password" placeholder="password" required>
+          </div>
+          <div class="ashee-options">
+            <label><input type="checkbox">Remember me</label>
+            <a href="#">Forgot Password</a>
+          </div>
+          <button type="submit" class="ashee-button">Login</button>
+          <p id="ashee-timer"></p>
+          <div class="ashee-register">
+            <p>Dont't have an account? <a href="">Register</a></p>
+          </div>
+        </form>
+      </div>
+      
+      
+      <script>
+        function asheeLogin(event){
+          event.preventDefault();
+      
+          const user = document .getElementById("ashee-username").value.trim();
+          const pass = document .getElementById("ashee-password").value.trim();
+          const timer = document .getElementById("ashee-timer");
+      
+          if(user === "" || pass === ""){
+            timer.textContent = "please enter both username and password .";
+            return;
+          }
+      
+          let countdown = 5;
+          timer.textContent =`Redirecting in ${countdown} seconds...`;
+      
+         
+          const interval = setInterval(() => {
+              countdown-- ;
+              if(countdown > 0){
+                timer.textContent = `Redirecting in ${countdown} seconds....`;
+              } else {
+                clearInterval(interval);
+                timer.textContent = "Time's up!";
+                setTimeout(() => {
+                  window.location.href ="";
+                },1000);
+              }
+              },1000);
+         }
+      
+      
+      
+      </script>
+</body>
+</html>

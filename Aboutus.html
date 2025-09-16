@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <style>
+
+        body{
+            
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header{
+            background-image: url(https://www.architecturecourses.org/sites/default/files/2024-06/minimalist-architecture-design-implementation.webp);
+            background-size: cover;
+            background-position: center;
+            padding: 80px 20px;
+            text-align: center;
+            color: #121111;
+        }
+        header h1 a{
+            text-decoration: none;
+            font-size: 60px;
+            color: inherit;
+        }
+
+        
+
+
+        .info-section{
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0, 0, 0.1);
+        }
+        
+        .info-section h4{
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .info-section h6{
+            line-height: 1.6;
+            margin-bottom:20px ;
+        }
+
+        .contact-form {
+               max-width: 600px;
+               margin: 40px auto;
+               background-color: #fff;
+               padding: 30px;
+               border-radius: 10px;
+               box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .contact-form input {
+            width: 100%;
+            margin-bottom: 30px;
+            padding: 10px 0;
+            font-size: 16px;
+            border: none;
+            border-bottom: 2px solid #888;
+            background-color: transparent;
+            outline:none ;
+            transition: border-color 0.3s;
+        }
+
+        .contact-form input:focus {
+               border-bottom-color: #007bff ;
+        }
+
+        .CONTACT {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px 20px;
+        }
+
+         .CONTACT img{
+            padding-left: 30px;
+                 border-radius: 20px;
+                 width: 400px;
+                 height: 400px;
+         }
+
+        .CONTACT > div{
+           flex: 1 1 300px;
+           max-width: 600px;
+        }
+
+        @media (max-width: 768px) {
+            .first,
+            .first.reverse{
+                flex-direction: column !important;
+                text-align: center;
+            }
+
+            .first img{
+                max-width: 90%;
+            }
+            .CONTACT{
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        .body{
+            padding-top: 40px ;
+            padding-bottom: 40px ;
+            background-color: #191414;
+        }
+
+
+
+
+       
+
+        .first{
+            padding-right: 200px;
+            padding-left: 200px;
+            display: flex;
+            align-items: center;
+            margin: 30px 20px;
+            opacity: -2;
+            transform: translateY(40px);
+            animation:  fadeslideup 1s forwards;
+        }
+        .first.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .first:nth-child(2){
+            animation-delay: 0.2s;
+        }
+        .first:nth-child(3){
+            animation-delay: 0.6s;
+        }
+
+         img{
+            width: 100%;
+            max-width:300px ;
+            height: auto;
+            margin:10px ;
+            border-radius: 8px;
+        }
+        p{
+            flex: 1;
+            margin: 10px;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+        .first p{
+            flex: 1;
+            margin: 10px;
+            font-size: 17px;
+            line-height: 1.6;
+            min-width: 250px;
+        }
+
+        @media(max-width=900px){
+            .first,
+            .first.reverse{
+                flex-direction: column !important;
+                text-align: center;
+            }
+
+        }
+        @keyframes fadeslideup {
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+        } 
+        
+         span{
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: 7px;
+        }
+
+
+
+
+      footer{
+          color: aliceblue;
+          margin-top: 10ox;
+          padding: 50px;
+          text-align: center;
+          background-color: rgb(18, 23, 28) ;
+      }
+
+      footer a {
+          text-decoration: none;
+      }
+
+    
+
+
+      .row{
+            background-color: gray;
+            color: rgba(6, 9, 11, 0.723);
+            padding: 100px; 
+            
+        }
+       
+        .col a{
+             display: inline;
+             text-decoration: none;
+             padding-left: 10px;
+             padding: 30px;
+             font-size:25px;
+             font-family:open;
+             list-style: disc;
+             font-variant: normal;
+             color: rgba(245, 245, 245, 0.748);
+        }
+        .col h4{
+            font-size: 35px;
+            font-family: serif;margin: 40px;
+        }
+       .col ul li{
+            display: inline;
+            color: black;
+            text-decoration: none;
+        }
+      
+
+        .imalast{
+                width: 300px;
+                height: 300px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+         <h1><a href=""> Home &gt; About Us</a>
+         </h1>
+    </header>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="first">
+        <img src="https://assets.promptbase.com/DALLE_IMAGES%2FjWjsUnpl6hewYIQO3SUVcFtzAlS2%2Fresized%2F1726074183652w_800x800.webp?alt=media&token=220d023a-ba0a-4f41-8972-e99d88c29a04"  alt="">
+    
+        <p><span> ARCHITECTURE</span> <br><br>
+         Our architecture service is dedicated to creating 
+         innovative and functional designs that cater to your
+          unique needs and aspirations. With a keen focus on 
+          both aesthetic appeal and practicality, our team of 
+          experienced architects collaborates closely with clients
+           to bring their vision to life. From concept development to
+            the final blueprint, we strive to exceed expectations by 
+            delivering designs that not only enhance the built environment
+             but also elevate the overall user experience. Whether it’s 
+             residential, commercial, or institutional projects, we are committed to 
+             delivering excellence in every aspect of architectural design.
+        </p>
+    </div>
+    
+    <div class="first reverse">
+        <img src="https://assets.promptbase.com/DALLE_IMAGES%2FjWjsUnpl6hewYIQO3SUVcFtzAlS2%2Fresized%2F1726074183652w_800x800.webp?alt=media&token=220d023a-ba0a-4f41-8972-e99d88c29a04" alt="">
+        <p> <span> DESIGN</span> <br><br>
+            Our design service encompasses both interior and exterior design solutions, tailored to suit your individual style and preferences. With a keen eye for detail and a passion for creativity, our team of designers works closely with clients to transform ideas into stunning realities. Whether it’s creating functional and aesthetically pleasing interiors for residential spaces or crafting innovative and eye-catching facades for commercial buildings, we are dedicated to delivering designs that inspire and captivate. 
+           </p>
+    </div>
+
+     
+    <DIV class="first">
+          <img src="https://assets.promptbase.com/DALLE_IMAGES%2FjWjsUnpl6hewYIQO3SUVcFtzAlS2%2Fresized%2F1726074183652w_800x800.webp?alt=media&token=220d023a-ba0a-4f41-8972-e99d88c29a04" alt="">
+        <P><SPAn>CONSTRUCTION</SPAn><br><br>
+            Our construction service is committed to delivering high-quality, on-time, and within-budget construction solutions for a wide range of projects. With a focus on professionalism and attention to detail, our experienced team of builders and craftsmen ensures that every aspect of the construction process is meticulously planned and executed to the highest standards. From site preparation and foundation work to finishing touches and handover, we are dedicated to exceeding client expectations and delivering projects that stand the test of time. 
+        </P>
+    </DIV>
+
+    
+    <div class="first reverse">
+        <img src="https://assets.promptbase.com/DALLE_IMAGES%2FjWjsUnpl6hewYIQO3SUVcFtzAlS2%2Fresized%2F1726074183652w_800x800.webp?alt=media&token=220d023a-ba0a-4f41-8972-e99d88c29a04" alt="">
+        <p><span>JOINERY</span><br><br>
+            Our joinery service specializes in crafting bespoke, custom-made joinery solutions that add style, functionality, and character to any space. From custom-built furniture pieces to intricate woodwork details, our team of skilled craftsmen combines traditional techniques with modern innovation to create unique and timeless pieces that reflect your individual taste and personality. Whether it’s crafting custom cabinetry for your kitchen, designing bespoke staircases, or creating unique architectural features, we are passionate about bringing your ideas to life with precision and craftsmanship. 
+        </p>
+    </div>
+
+
+
+
+
+
+    <section style="background-color: #000000; padding: 40px 20px; font-family: Arial , sans-serif;" >
+        <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; text-align: center; color: #2c3e50;">
+
+            <div style="flex: 1 1 200px; margin: 20px;">
+               <h2 style="font-size: 48px; margin: 0; color: #e67e22  ;">
+               <span class="rc-counter" data-rc-target="40">0</span><span style="color: #ffffff;">+</span>
+               </h2>
+               <p style="font-size: 18px; margin: 10px 0 0 ; color: white;">Years of experience</p>
+            </div>
+
+            <div style="flex: 1 1 200px; margin: 20px;">
+                <h2 style="font-size: 48px; margin: 0; color: #e67e22;">
+                    <span class="rc-counter" data-rc-target="500">0</span><span style="color: #ffffff;">+</span>
+                </h2>
+                <p style="font-size: 18px; margin: 10px 0 0 ; color: white;">Project completed</p>
+             </div>
+
+             <div style="flex: 1 1 200px; margin: 20px;">
+                <h2 style="font-size: 48px; margin: 0; color: #e67e22;">
+                    <span class="rc-counter" data-rc-target="3">0</span><span style="color: white;">+</span>
+                </h2>
+                <p style="font-size: 18px; margin: 10px 0 0 ; color: white;">Geographical Reach</p>
+             </div>
+
+             <div style="flex: 1 1 200px; margin: 20px;">
+                <h2 style="font-size: 48px; margin: 0; color: #e67e22;">
+                    <span class="rc-counter" data-rc-target="400">0</span><span style="color: white;">+</span>
+                </h2>
+                <p style="font-size: 18px; margin: 10px 0 0 ; color: white;">Clients Served</p>
+             </div>
+        </div>
+
+    </section>
+    <script>
+        document.addEventListener("DOMContentLoaded",()=> {
+            const counters = document.querySelectorAll(".rc-counter") ;
+
+            counters.forEach(counter => {
+                const target = +counter.getAttribute("data-rc-target");
+                let count = 0
+                const increment = target / 200;
+
+                const updateCount = () => {
+                    count += increment;
+                    if (count<target){
+                        counter.textContent = Math.floor(count);
+                        requestAnimationFrame(updateCount);
+                    }else{
+                        counter.textContent = target ;
+                    }
+                };
+                
+                updateCount()
+            });
+        })
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+     <div class="body">
+
+      <div class="CONTACT">
+       
+
+        <div class="info-section text-center">
+            <h4>Let's Design Something Amazing Together</h4>
+            <hr>
+            <h6>
+                Office #304, Business Venue Building, <br>
+                Oud Metha Road, <br>
+                Plot -467-445 Dubai , UAE
+            </h6>
+            <h4>Get in Touch</h4>
+            <h6>
+                +867 79 787 789 <br>
+                +998 66 967 787
+            </h6>
+         </div>
+         
+        
+        <div class="contact-form">
+            <form>
+                <input type="text" placeholder="First Name " name="Name" required>
+                <input type="tel" placeholder="Phone Number" name="Phone" required>
+                <input type="email" placeholder="Email Address" name="Email" required>
+            </form>
+        </div>
+    </div>
+
+</div>
+
+
+
+
+
+<div class="container-fluid text-center ">
+    <div class="row">
+      <div class="col">
+             <h4>CONTACT INFORMATION</h4> <br>
+             <p>+971 55 855 5043 <br>
+                +971 43 977 310 <br>
+                info@refiniteconstruction.com <br>
+                office #304, business venue building , Oud Metha Road ,
+                Plot -319-114 Dubai , UAE
+        </p>
+      </div>
+      <div class="col">
+           <img   class="imalast"  src="https://media.istockphoto.com/id/1359838986/photo/the-manager-is-reading-the-resume-and-is-interviewing-the-new-employee-negotiating-business.jpg?s=612x612&w=0&k=20&c=x6gpp9jg1zb0rJ3Xnvor4dZT8-mAGQ4XAza4y3cN_-w="       alt="">
+      </div>
+      <div class="col">
+               <h4>SERVICE</h4>
+          <ul>
+            <li><a href="">Concept creation</a></li> <br>
+            <li><a href="">Design Consulting</a></li> <br>
+            <li><a href="">Civil contracting</a></li> <br>
+            <li><a href="">DM approvals</a></li> <br>
+            <li><a href="">Project Managements </a></li> <br>
+          </ul>
+       </div>
+    </div>
+</div> 
+<footer>
+2025 &copy Refinite construction International All rights reserved
+<br>
+<a href="">Private Policy</a>
+</footer>
+
+
+
+ <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+</body>
+</html>
